@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Potential of Human is a Next.js 15 website for adaptive personal training, with a working contact backend that emails form submissions and uploaded files to Marc Kleyman.
 
 ## Getting Started
 
@@ -16,7 +16,22 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Contact Backend
+
+The contact form posts to `src/app/api/contact/route.ts` and sends submissions to `marckleyman4@gmail.com`. It supports multiple uploaded files with a 10 MB per-file limit.
+
+Create `.env.local` from `.env.example` and fill in SMTP credentials:
+
+```bash
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER=marckleyman4@gmail.com
+SMTP_PASS=your-app-password-here
+SMTP_FROM="Potential of Human <marckleyman4@gmail.com>"
+```
+
+For Gmail, use a Google App Password rather than your normal account password.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
