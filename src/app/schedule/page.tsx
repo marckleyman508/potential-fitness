@@ -6,8 +6,9 @@ export default function SchedulePage() {
   return (
     <>
       <PageHero
+        eyebrow="Calendly Booking"
         title="Schedule Your Consultation"
-        description="Book a time that works for you. We'll discuss your goals, needs, and how we can help you on your journey."
+        text="Book a time that works for you. We'll discuss your goals, needs, and how we can help you on your journey."
       />
       <section className="section">
         <div className="container max-w-3xl">
